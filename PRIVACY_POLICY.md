@@ -10,8 +10,8 @@ square brackets before publishing.
 
 ## 1. Who we are
 
-The app is developed by **[Your name or company name]** ("the developer").
-For privacy questions, contact: **[your email address]**.
+The app is developed by **Ramanand Tomar** ("the developer").
+For privacy questions, contact: **ramanandtomar1234@gmail.com**.
 
 ## 2. Data we do NOT collect
 

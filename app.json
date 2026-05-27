@@ -23,7 +23,8 @@
       "blockedPermissions": [
         "android.permission.RECORD_AUDIO",
         "android.permission.FOREGROUND_SERVICE",
-        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
       ],
       "package": "com.ramanandtomar07.zendoku"
     },
@@ -60,6 +61,12 @@
         "projectId": "0784876a-66cd-490b-b4fa-b51622a3c029"
       }
     },
-    "owner": "ramanandtomar07"
+    "owner": "ramanandtomar07",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/0784876a-66cd-490b-b4fa-b51622a3c029"
+    }
   }
 }

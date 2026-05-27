@@ -14,6 +14,7 @@
     "expo-sharing": "~56.0.14",
     "expo-splash-screen": "~56.0.10",
     "expo-status-bar": "~56.0.4",
+    "expo-updates": "~56.0.17",
     "immer": "^11.1.8",
     "lottie-react-native": "~7.3.4",
     "moti": "^0.30.0",
