@@ -1,10 +1,9 @@
 # Privacy Policy — ZenDoku
 
-_Last updated: [REPLACE WITH DATE — e.g. 2026-05-24]_
+_Last updated: 2026-05-27_
 
 This privacy policy describes how **ZenDoku** ("the app", "we", "us") handles
-information when you use the app. Please replace the placeholders in
-square brackets before publishing.
+information when you use the app.
 
 ---
 
@@ -104,11 +103,4 @@ Store update note.
 
 ## 8. Contact
 
-Questions about this policy? Email **[your email address]**.
-
----
-
-_This is a template. Replace the bracketed placeholders before publishing.
-If you operate in the EU, UK, California, or Brazil, you should have a
-lawyer review this before going live. The author of this template is not
-your lawyer._
+Questions about this policy? Email **ramanandtomar1234@gmail.com**.
